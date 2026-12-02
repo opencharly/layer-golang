@@ -30,7 +30,7 @@ Canonical files:
   check (`charly-go-build-ok`), and the `package=go` check with its
   `package_map`.
 - This is a dependency candy for Go-based tools (e.g. `layer-gifgrep`,
-  `layer-gogcli`); the toolchain it lands is what they compile with.
+  `layer-goplaces`); the toolchain it lands is what they compile with.
 
 ## Modify this repo
 
