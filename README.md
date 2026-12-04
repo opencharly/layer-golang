@@ -40,7 +40,7 @@ go run main.go           # compile and run a program
 
 - `charly.yml` — the `golang:` candy entity: the per-distro package arms and the
   `check:` steps (including the compile-and-run check).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
